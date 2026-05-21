@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoWork - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 flex flex-col min-h-screen">
+
+    <!-- Header -->
+    <nav class="bg-white shadow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="home.html" class="flex-shrink-0 flex items-center">
+                        <span class="font-bold text-2xl text-indigo-600">CoWork</span>
+                    </a>
+                    <div class="hidden sm:ml-8 sm:flex sm:space-x-8">
+                        <a href="home.html"
+                            class="border-indigo-500 text-gray-900 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Home</a>
+                        <a href="spaces.php"
+                            class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Spaces</a>
+                        <a href="pricing.php"
+                            class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Pricing</a>
+                        <a href="availability.php"
+                            class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Search</a>
+                    </div>
+                </div>
+                <div class="hidden sm:ml-6 sm:flex sm:items-center space-x-4">
+                    <a href="login.html" class="text-gray-500 hover:text-gray-700 text-sm font-medium">Log in</a>
+                    <a href="register.html"
+                        class="bg-indigo-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-indigo-700 transition">Register</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="relative bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div
+                class="relative z-10 pb-8 bg-white sm:pb-16 md:pb-20 lg:max-w-2xl lg:w-full lg:pb-28 xl:pb-32 pt-20 px-4 sm:px-6 lg:px-8">
+                <main class="mt-10 mx-auto max-w-7xl sm:mt-12 md:mt-16 lg:mt-20 xl:mt-28">
+                    <div class="sm:text-center lg:text-left">
+                        <h1 class="text-4xl tracking-tight font-extrabold text-gray-900 sm:text-5xl md:text-6xl">
+                            <span class="block xl:inline">Work differently in our</span>
+                            <span class="block text-indigo-600 xl:inline">modern spaces</span>
+                        </h1>
+                        <p
+                            class="mt-3 text-base text-gray-500 sm:mt-5 sm:text-lg sm:max-w-xl sm:mx-auto md:mt-5 md:text-xl lg:mx-0">
+                            Discover the perfect environment for your creativity and productivity. Whether you need a
+                            collaborative open desk or a quiet private meeting room, we have exactly what you need.
+                        </p>
+                        <div class="mt-5 sm:mt-8 sm:flex sm:justify-center lg:justify-start">
+                            <div class="rounded-md shadow">
+                                <a href="spaces.php"
+                                    class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 md:py-4 md:text-lg transition">
+                                    View Spaces
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+        <div class="lg:absolute lg:inset-y-0 lg:right-0 lg:w-1/2">
+            <img class="h-56 w-full object-cover sm:h-72 md:h-96 lg:w-full lg:h-full"
+                src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1000"
+                alt="Coworking space hero image">
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <div class="py-16 bg-gray-50 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">About Us</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    More than just a workplace
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto">
+                    Our coworking space is designed to foster innovation and community. We provide state-of-the-art
+                    facilities with high-speed internet, unlimited coffee, and ergonomic furniture to keep you at your
+                    best.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Available Space Types -->
+    <div class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center mb-10">
+                <h2 class="text-3xl font-extrabold text-gray-900">Available Space Types</h2>
+            </div>
+            <div class="mt-10">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                    <!-- Shared Space -->
+                    <div
+                        class="rounded-lg shadow-lg overflow-hidden flex flex-col bg-white border border-gray-100 hover:shadow-xl transition">
+                        <div class="flex-shrink-0">
+                            <img class="h-64 w-full object-cover"
+                                src="https://images.unsplash.com/photo-1527192491265-7e15c55b1ed2?auto=format&fit=crop&q=80&w=800"
+                                alt="Shared Space">
+                        </div>
+                        <div class="flex-1 p-6 flex flex-col justify-between">
+                            <div class="flex-1">
+                                <p class="text-sm font-medium text-indigo-600">Open Area</p>
+                                <a href="spaces.php" class="block mt-2">
+                                    <p class="text-xl font-semibold text-gray-900">Shared Working Space</p>
+                                    <p class="mt-3 text-base text-gray-500">A vibrant, open-plan area perfect for
+                                        freelancers, remote workers, and small teams looking for a dynamic environment.
+                                    </p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Private Room -->
+                    <div
+                        class="rounded-lg shadow-lg overflow-hidden flex flex-col bg-white border border-gray-100 hover:shadow-xl transition">
+                        <div class="flex-shrink-0">
+                            <img class="h-64 w-full object-cover"
+                                src="https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&q=80&w=800"
+                                alt="Private Meeting Room">
+                        </div>
+                        <div class="flex-1 p-6 flex flex-col justify-between">
+                            <div class="flex-1">
+                                <p class="text-sm font-medium text-indigo-600">Exclusive</p>
+                                <a href="spaces.php" class="block mt-2">
+                                    <p class="text-xl font-semibold text-gray-900">Private Meeting Room</p>
+                                    <p class="mt-3 text-base text-gray-500">Fully equipped, soundproof meeting rooms for
+                                        confidential discussions, client pitches, or focused group work.</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Section -->
+    <div class="bg-gray-50 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-extrabold text-gray-900 mb-8 text-center">Gallery</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <img class="w-full h-48 object-cover rounded-lg shadow-sm"
+                    src="https://images.unsplash.com/photo-1556761175-5973dc0f32b7?auto=format&fit=crop&q=80&w=600"
+                    alt="Gallery image 1">
+                <img class="w-full h-48 object-cover rounded-lg shadow-sm"
+                    src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&q=80&w=600"
+                    alt="Gallery image 2">
+                <img class="w-full h-48 object-cover rounded-lg shadow-sm"
+                    src="https://images.unsplash.com/photo-1505531980327-4632f0592f33?auto=format&fit=crop&q=80&w=600"
+                    alt="Gallery image 3">
+                <img class="w-full h-48 object-cover rounded-lg shadow-sm"
+                    src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=600"
+                    alt="Gallery image 4">
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 mt-auto">
+        <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center text-white mb-4 md:mb-0">
+                <span class="font-bold text-xl tracking-wider">CoWork</span>
+            </div>
+            <div class="text-center md:text-right text-gray-400 text-sm">
+                <p>&copy; 2026 CoWork Space. All rights reserved.</p>
+                <p class="mt-1">Contact us: info@coworkspace.com | +1 (555) 123-4567</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
